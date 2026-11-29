@@ -45,3 +45,13 @@ In **Settings**, use the separate tabs to configure application preferences and 
 ## Testing
 
 No automated tests have been added for the new DNA/RNA translation and frame-selection functionality, the redesigned Settings tabs and theme management, or the Home page. Tests covering these new features and their expected behavior should be added to the test suite.
+
+## AI Assistance
+
+ChatGPT was used to develop a comprehensive document describing all requested changes, features, UI improvements, and general implementation requirements.
+
+This document was then provided to the GitHub AI assistant in Visual Studio Code, which was used to implement the changes in the application.
+
+Only a small number of short follow-up prompts were needed to refine the implementation and address minor issues in the final product.
+
+Document is added in "Day06 AI Assistance.md"
