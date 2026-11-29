@@ -1,0 +1,22 @@
+{
+  "name": "Sunset222",
+  "baseTheme": "Light",
+  "colors": {
+    "page": "#fff8f1",
+    "surface": "#ffffff",
+    "surface-raised": "#fff0e4",
+    "text": "#3e2d32",
+    "muted": "#806b6d",
+    "border": "#e8cfc4",
+    "accent": "#cf6f72",
+    "accent-strong": "#b9515c",
+    "success": "#347d62",
+    "warning": "#98702c",
+    "danger": "#b64848",
+    "hydrophobic": "#2d9175",
+    "neutral": "#6f829b",
+    "hydrophilic": "#477eb1",
+    "negative": "#bc5264",
+    "positive": "#a06c2f"
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "name": "Forest",
+  "baseTheme": "Dark",
+  "colors": {
+    "page": "#101711",
+    "surface": "#18231a",
+    "surface-raised": "#223126",
+    "text": "#edf5e9",
+    "muted": "#a7bba5",
+    "border": "#405444",
+    "accent": "#a1d982",
+    "accent-strong": "#6eb74f",
+    "success": "#71d19b",
+    "warning": "#e9c66e",
+    "danger": "#f18478",
+    "hydrophobic": "#74c990",
+    "neutral": "#a5bd91",
+    "hydrophilic": "#85b6d6",
+    "negative": "#df8190",
+    "positive": "#e5aa5e"
+  }
+}

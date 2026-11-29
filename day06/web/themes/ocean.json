@@ -1,0 +1,22 @@
+{
+  "name": "Ocean",
+  "baseTheme": "Dark",
+  "colors": {
+    "page": "#07131c",
+    "surface": "#0d202b",
+    "surface-raised": "#143141",
+    "text": "#e6f4f7",
+    "muted": "#9abac4",
+    "border": "#315465",
+    "accent": "#55c7e5",
+    "accent-strong": "#249bbd",
+    "success": "#64d6a5",
+    "warning": "#f0c66f",
+    "danger": "#ff8989",
+    "hydrophobic": "#49c5a6",
+    "neutral": "#85b8cf",
+    "hydrophilic": "#56b9e8",
+    "negative": "#ed819a",
+    "positive": "#f2ae61"
+  }
+}
